@@ -12,6 +12,6 @@
     - **Tugas 1/**
     - **images/**
     - `index.html`
-  - **Tugas UTS/**
+    - **Tugas 2/**
     - `index.html`
   - `README.md`
