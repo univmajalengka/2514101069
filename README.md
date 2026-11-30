@@ -10,8 +10,8 @@
 - **2514101069/**
   - **PABW/**
     - **Tugas 1/**
-    - **images/**
-    - `index.html`
+     - **images/**
+     - `index.html`
     - **Tugas 2/**
-    - `index.html`
+     - `index.html`
   - `README.md`
