@@ -1,4 +1,4 @@
-# Tiket Kolam Renang Tiket Renang Majalengka
+# Tiket Kolam Renang Tirta Indah Majalengka
 1. Taruh folder di `htdocs` XAMPP, nyalakan Apache dan MySQL.
 2. Impor `database/database.sql` lewat phpMyAdmin.
 3. Buka http://localhost/tiket-kolam/index.php
